@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1767850698269",
+    "name": "Test",
+    "email": "test@gmail.com",
+    "passwordHash": "$2b$10$S5x1EgcIdNg2NzbyzMnQDO9.k9m8VN5VrkOHQkRpbSoqs.JeI/QxO",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Test",
+    "bio": "New to Inkwell. Excited to share my thoughts!",
+    "createdAt": "2026-01-08T05:38:18.269Z"
+  }
+]
